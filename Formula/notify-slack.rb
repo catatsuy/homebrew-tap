@@ -1,18 +1,18 @@
 class NotifySlack < Formula
   desc "Post messages and snippets to Slack from the command line"
   homepage "https://github.com/catatsuy/notify_slack"
-  version "0.5.9"
+  version "0.5.18"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.arm?
     # renovate: datasource=custom.notify-slack-darwin-arm64 depName=catatsuy/notify_slack asset=notify_slack-darwin-arm64.tar.gz
-    url "https://github.com/catatsuy/notify_slack/archive/refs/tags/v0.5.17.tar.gz"
-    sha256 "12444aa28e7fdd4478dc4349fedb3771d8688f4d432e51d95936688e8a37e5cc"
+    url "https://github.com/catatsuy/notify_slack/releases/download/v0.5.18/notify_slack-darwin-arm64.tar.gz"
+    sha256 "c71f378e70badcd1a757f1fa0b451cc66f475a1723b97a956d1464bdf4a653a4"
   else
     # renovate: datasource=custom.notify-slack-darwin-amd64 depName=catatsuy/notify_slack asset=notify_slack-darwin-amd64.tar.gz
-    url "https://github.com/catatsuy/notify_slack/releases/download/v0.5.9/notify_slack-darwin-amd64.tar.gz"
-    sha256 "0fbbf78b6fc4e4e3665e3169f29cc0e25ad0e773df832a81fff0e847cde5e206"
+    url "https://github.com/catatsuy/notify_slack/releases/download/v0.5.18/notify_slack-darwin-amd64.tar.gz"
+    sha256 "4853e0fe6576c7086adb199a312cbcc77bcb56d9d108062255cdae8c641acb94"
   end
 
   def install
