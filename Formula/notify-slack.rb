@@ -7,8 +7,8 @@ class NotifySlack < Formula
 
   if Hardware::CPU.arm?
     # renovate: datasource=custom.notify-slack-darwin-arm64 depName=catatsuy/notify_slack asset=notify_slack-darwin-arm64.tar.gz
-    url "https://github.com/catatsuy/notify_slack/releases/download/v0.5.18/notify_slack-darwin-arm64.tar.gz"
-    sha256 "c71f378e70badcd1a757f1fa0b451cc66f475a1723b97a956d1464bdf4a653a4"
+    url "https://github.com/catatsuy/notify_slack/archive/refs/tags/v0.6.0.tar.gz"
+    sha256 "fa194226398e60568cccc9cc9084bef028defd29ebd5bc3c6214516836dc072b"
   else
     # renovate: datasource=custom.notify-slack-darwin-amd64 depName=catatsuy/notify_slack asset=notify_slack-darwin-amd64.tar.gz
     url "https://github.com/catatsuy/notify_slack/releases/download/v0.5.18/notify_slack-darwin-amd64.tar.gz"
